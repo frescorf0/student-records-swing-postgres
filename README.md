@@ -25,8 +25,7 @@ CREATE TABLE students (
     full_name VARCHAR(120) NOT NULL,
     email VARCHAR(150) UNIQUE NOT NULL,
     gpa NUMERIC(3, 2) CHECK (gpa >= 0.00 AND gpa <= 4.00),
-    created_
-    at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 ```
 ## Configuration Setup
