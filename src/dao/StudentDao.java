@@ -41,7 +41,7 @@ public class StudentDao {
 				PreparedStatement ps = conn.prepareStatement(sql)) {
 			ps.setString(1, student.getFull_name());
 			ps.setString(2, student.getEmail());
-			ps.setString(3, student.getGpa());
+			ps.setDouble(3, Double.parseDouble(student.getGpa()));
 			ps.setString(4, student.getStudent_code());
 			return ps.executeUpdate() > 0;
 		}
