@@ -40,6 +40,6 @@ db.password=your_password_here
 ```
 
 ## Running in Eclipse 
-1.Importe the project into Eclipse IDE.
-2.Add the PostgresSQL JDBC driver JAR(postgresql-*.jar)to the project Classpath/Referenced Libraries.
+1.Importe the project into Eclipse IDE.<br>
+ 2.Add the PostgresSQL JDBC driver JAR(postgresql-*.jar)to the project Classpath/Referenced Libraries.<br>
 3.Run src/ui/StudentAppFrame.java.
